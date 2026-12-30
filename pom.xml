@@ -20,6 +20,12 @@
             <artifactId>jnativehook</artifactId>
             <version>2.2.2</version>
         </dependency>
+        <!-- Linux Wayland 后端用 JNA 调 libc 的 open/read/write/ioctl 访问 evdev 与 uinput -->
+        <dependency>
+            <groupId>net.java.dev.jna</groupId>
+            <artifactId>jna</artifactId>
+            <version>5.19.1</version>
+        </dependency>
     </dependencies>
 
     <build>

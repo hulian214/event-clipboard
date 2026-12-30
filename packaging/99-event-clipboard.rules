@@ -1,0 +1,3 @@
+# 让 input 组可写 /dev/uinput（事件剪贴板 Wayland 后端创建虚拟设备用）
+# 安装到 /etc/udev/rules.d/ 后执行 udevadm control --reload-rules
+KERNEL=="uinput", GROUP="input", MODE="0660", OPTIONS+="static_node=uinput"
